@@ -1,0 +1,14 @@
+**/bin/
+**/obj/
+**/.vs/
+**/appsettings.Development.json
+**/*.db
+**/*.db-wal
+**/*.db-shm
+**/backups/
+**/*.dump
+**/*.sql
+**/*.user
+**/*.suo
+.env
+.env.*

@@ -1,0 +1,36 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+dist-ssr/
+*.tsbuildinfo
+
+# .NET build artifacts
+backend/**/bin/
+backend/**/obj/
+*.user
+*.suo
+.vs/
+
+# Secrets & local configs (NEVER commit these)
+backend/Atelier.Api/appsettings.Development.json
+.env
+.env.*
+!.env.example
+
+# Netlify local state
+.netlify/
+
+# Local databases & backups
+*.db
+*.db-wal
+*.db-shm
+backups/
+*.sql
+*.dump
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+*.log
+*.HEIC
+*.heic

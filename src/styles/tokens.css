@@ -1,0 +1,79 @@
+:root {
+  /* Luxury Nude Editorial Font System (Full Ukrainian Cyrillic + Polish Diacritics) */
+  --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-label: 'Tenor Sans', 'Jost', sans-serif;
+  --font-sans: 'Jost', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Exact Luxury Nude Brand Palette */
+  --milk: #F5F0EA;
+  --blush-beige: #DCCBBE;
+  --champagne: #B69B87;
+  --umber: #806B5C;
+  --chocolate: #292522;
+
+  /* Default Light Theme — Luxury Nude */
+  --bg-primary: #F5F0EA;
+  --bg-secondary: #ECE4DB;
+  --bg-band: #DCCBBE;
+  --bg-elevated: #FAF7F3;
+  --bg-surface: #EFE8DF;
+  --bg-glass: rgba(245, 240, 234, 0.94);
+  --bg-input: #FAF7F3;
+
+  --text-primary: #292522;
+  --text-secondary: #5D4E43;
+  --text-muted: #6C5B4E;
+  --text-accent: #806B5C;
+  --text-on-dark: #F5F0EA;
+  --text-on-dark-muted: #DCCBBE;
+
+  --accent: #B69B87;
+  --accent-strong: #806B5C;
+  --border-subtle: rgba(128, 107, 92, 0.24);
+  --border-strong: rgba(41, 37, 34, 0.32);
+  --border-solid: #B69B87;
+
+  /* Architectural Editorial Shapes (no rounded AI pill cards) */
+  --radius-none: 0px;
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --radius-pill: 0px;
+
+  /* Flat Editorial Surfaces */
+  --shadow-soft: 0 12px 32px rgba(41, 37, 34, 0.06);
+
+  /* Layout */
+  --container-max: 1260px;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 0.22s var(--ease-editorial);
+  --transition-med: 0.42s var(--ease-editorial);
+}
+
+/* Optional Inverted Espresso Nude Theme (toggled via moon/sun icon) */
+[data-theme='dark'] {
+  --bg-primary: #292522;
+  --bg-secondary: #312C28;
+  --bg-band: #36302B;
+  --bg-elevated: #322D29;
+  --bg-surface: #24201D;
+  --bg-glass: rgba(41, 37, 34, 0.94);
+  --bg-input: #221F1C;
+
+  --text-primary: #F5F0EA;
+  --text-secondary: #DCCBBE;
+  --text-muted: #CDB9A9;
+  --text-accent: #DCCBBE;
+  --text-on-dark: #F5F0EA;
+  --text-on-dark-muted: #DCCBBE;
+
+  --accent: #B69B87;
+  --accent-strong: #DCCBBE;
+  --border-subtle: rgba(220, 203, 190, 0.2);
+  --border-strong: rgba(220, 203, 190, 0.4);
+  --border-solid: #B69B87;
+
+  --shadow-soft: 0 16px 40px rgba(0, 0, 0, 0.28);
+}

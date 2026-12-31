@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Zmień na docelową domenę po jej podpięciu (np. https://podlenskih.pl/sitemap.xml)
+Sitemap: https://luxury-makeup-atelier.netlify.app/sitemap.xml
